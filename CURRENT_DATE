@@ -1,0 +1,1 @@
+        COUNT(CASE WHEN created_at  - INTERVAL '30 days' THEN 1 END) as new_consultations_30d

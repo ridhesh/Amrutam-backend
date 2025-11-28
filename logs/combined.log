@@ -1,0 +1,323 @@
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:57:51.256Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:57:51.263Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:57:51.268Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:57:51.268Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:57:51.269Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:58:09.892Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:58:09.898Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:58:09.900Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:58:09.901Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:58:09.901Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:58:11.351Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:58:11.358Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:58:11.362Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:58:11.362Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:58:11.363Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:58:28.160Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:58:28.167Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:58:28.171Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:58:28.171Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:58:28.172Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:06.579Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:06.585Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:59:06.588Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:59:06.589Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:59:06.590Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:15.496Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:15.503Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:59:15.506Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:59:15.507Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:59:15.507Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:21.806Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:21.817Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:59:21.819Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:59:21.820Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:59:21.821Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:33.471Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:33.480Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:59:33.482Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:59:33.483Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:59:33.484Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:41.399Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:41.405Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:59:41.409Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:59:41.410Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:59:41.411Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:52.893Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T03:59:52.901Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T03:59:52.904Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T03:59:52.905Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T03:59:52.906Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:10.986Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:10.991Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:00:10.994Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:00:10.995Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:00:10.996Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:22.407Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:22.412Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:00:22.415Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:00:22.415Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:00:22.416Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:30.872Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:30.878Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:00:30.881Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:00:30.882Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:00:30.882Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:45.664Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:00:45.669Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:00:45.672Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:00:45.673Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:00:45.674Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:01:04.496Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:01:04.502Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:01:04.506Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:01:04.507Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:01:04.507Z"}
+{"level":"info","message":"Shutting down server...","timestamp":"2025-11-28T04:01:13.048Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:01:42.427Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:01:42.432Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:01:42.435Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:01:42.436Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:01:42.436Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:03:19.759Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:03:19.766Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:03:19.769Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:03:19.770Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:03:19.771Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:03:50.490Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:03:50.501Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:03:50.504Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:03:50.505Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:03:50.506Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:04:51.549Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:04:51.555Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:04:51.558Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:04:51.559Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:04:51.559Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:05:03.598Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:05:03.604Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:05:03.606Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:05:03.607Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:05:03.608Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:05:16.764Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:05:16.770Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:05:16.773Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:05:16.773Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:05:16.774Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:03.312Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:03.318Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:26:03.321Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:26:03.321Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:26:03.322Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:11.271Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:11.280Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:26:11.284Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:26:11.286Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:26:11.287Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:19.917Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:19.924Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:26:19.928Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:26:19.928Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:26:19.929Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:54.006Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:26:54.011Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:26:54.014Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:26:54.015Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:26:54.016Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:10.323Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:10.331Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:27:10.334Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:27:10.335Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:27:10.335Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:18.169Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:18.176Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:27:18.182Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:27:18.183Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:27:18.184Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:39.851Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:39.856Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:27:39.860Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:27:39.860Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:27:39.861Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:47.657Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:27:47.662Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:27:47.665Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:27:47.665Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:27:47.666Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:28:42.894Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:28:42.907Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:28:42.915Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:28:42.919Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:28:42.930Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:28:50.337Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:28:50.343Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:28:50.345Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:28:50.346Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:28:50.347Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:00.952Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:01.059Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:01.251Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:01.383Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:01.474Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:01.522Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:01.618Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:01.664Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:06.951Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:07.115Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:07.309Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:07.491Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:07.583Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:07.630Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:07.721Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:07.770Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:12.626Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:12.748Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:12.953Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:13.003Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:13.103Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:13.151Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:13.401Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:13.459Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:21.252Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:21.401Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:21.632Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:21.691Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:21.795Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:21.848Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:21.954Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:22.017Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:47.563Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:47.672Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:47.856Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:48.032Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:48.144Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:48.197Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:29:48.288Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:29:48.340Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:30:37.324Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:30:37.333Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:30:37.338Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:30:37.340Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:30:37.341Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:43.805Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:44.094Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:44.363Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:30:44.440Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:44.541Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:30:44.593Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:44.698Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:30:44.754Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:30:46.619Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:30:46.625Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:30:46.627Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:30:46.628Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:30:46.629Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:30:51.565Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:30:51.576Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:30:51.580Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:30:51.581Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:30:51.581Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:53.783Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:53.984Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:54.182Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:30:54.230Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:54.322Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:30:54.377Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:30:54.463Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:30:54.511Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:31:22.409Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:31:22.416Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:31:22.420Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:31:22.421Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:31:22.422Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:25.840Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:25.973Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:26.203Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:31:26.263Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:26.376Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:31:26.423Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:26.519Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:31:26.568Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:31:41.237Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:31:41.247Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:31:41.254Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:31:41.255Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:31:41.256Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:44.085Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:44.240Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:44.499Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:31:44.558Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:44.783Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:31:44.866Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["patient.test@example.com"],"text":"SELECT id FROM users WHERE email = $1","timestamp":"2025-11-28T04:31:44.982Z"}
+{"error":"relation \"users\" does not exist","level":"error","message":"Query error:","params":["nonexistent@example.com"],"text":"SELECT u.id, u.email, u.password_hash, u.role, u.is_verified, \n              p.first_name, p.last_name \n       FROM users u \n       LEFT JOIN profiles p ON u.id = p.user_id \n       WHERE u.email = $1","timestamp":"2025-11-28T04:31:45.042Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:32:09.713Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:32:09.719Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:32:09.724Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:32:09.725Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:32:09.726Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:32:57.928Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:32:57.938Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:32:57.965Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:32:57.966Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:32:57.967Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:35:47.548Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:35:47.554Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:35:47.558Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:35:47.559Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:35:47.560Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:36:49.351Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T04:36:49.357Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T04:36:49.362Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T04:36:49.362Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T04:36:49.363Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:04:32.719Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:04:32.733Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:04:32.739Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:04:32.741Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:04:32.742Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:19:25.738Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:19:25.744Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:19:25.746Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:19:25.747Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:19:25.749Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:19:32.769Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:19:32.774Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:19:32.777Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:19:32.778Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:19:32.780Z"}
+{"level":"error","message":"Failed to start server: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string","stack":"Error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string\n    at D:\\New-Backend\\amrutam-telemedicine\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async startServer (D:\\New-Backend\\amrutam-telemedicine\\src\\server.js:9:5)","timestamp":"2025-11-28T05:20:49.664Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:21:20.765Z"}
+{"level":"error","message":"Failed to start server: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string","stack":"Error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string\n    at D:\\New-Backend\\amrutam-telemedicine\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async startServer (D:\\New-Backend\\amrutam-telemedicine\\src\\server.js:9:5)","timestamp":"2025-11-28T05:21:45.916Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:24:15.991Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:24:15.997Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:24:16.000Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:24:16.001Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:24:16.001Z"}
+{"level":"info","message":"Shutting down server...","timestamp":"2025-11-28T05:27:33.914Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:27:37.030Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:27:37.036Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:27:37.039Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:27:37.040Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:27:37.040Z"}
+{"level":"info","message":"Shutting down server...","timestamp":"2025-11-28T05:36:45.661Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:36:57.751Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:36:57.757Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:36:57.760Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:36:57.761Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:36:57.762Z"}
+{"level":"info","message":"Shutting down server...","timestamp":"2025-11-28T05:38:04.171Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:46:29.879Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T05:46:29.894Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T05:46:29.904Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T05:46:29.905Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T05:46:29.905Z"}
+{"level":"info","message":"Shutting down server...","timestamp":"2025-11-28T06:42:17.967Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T06:46:19.285Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T06:46:19.303Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2025-11-28T06:46:19.375Z"}
+{"level":"info","message":"Health check available at http://localhost:3000/health","timestamp":"2025-11-28T06:46:19.381Z"}
+{"level":"info","message":"API Documentation available at http://localhost:3000/api-docs","timestamp":"2025-11-28T06:46:19.384Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2025-11-28T06:48:33.667Z"}
+{"email":"demo.patient@amrutam.com","level":"info","message":"User registered successfully","timestamp":"2025-11-28T06:48:34.338Z","userId":7}
+{"email":"demo.patient@amrutam.com","level":"info","message":"User logged in successfully","timestamp":"2025-11-28T06:49:14.189Z","userId":7}

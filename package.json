@@ -1,0 +1,53 @@
+{
+  "name": "amrutam-telemedicine",
+  "version": "1.0.0",
+  "description": "Production-grade telemedicine backend system",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node scripts/start-dev.js",
+    "setup": "npm run setup:env && npm run setup:db",
+    "setup:env": "node scripts/setup-environment.js",
+    "setup:db": "node scripts/setupDatabase.js",
+    "test:setup": "node scripts/setup-test-db.js",
+    "test": "set NODE_ENV=test&& npm run test:setup && jest --forceExit",
+    "test:watch": "set NODE_ENV=test&& jest --watch --forceExit",
+    "test:coverage": "set NODE_ENV=test&& npm run test:setup && jest --coverage --forceExit",
+    "test:integration": "set NODE_ENV=test&& npm run test:setup && jest tests/integration/ --forceExit",
+    "test:unit": "set NODE_ENV=test&& jest tests/unit/ --forceExit",
+    "test:health": "set NODE_ENV=test&& jest tests/integration/health.test.js --forceExit",
+    "test:auth": "set NODE_ENV=test&& npm run test:setup && jest tests/integration/auth.test.js --forceExit",
+    "test:middleware": "set NODE_ENV=test&& jest tests/unit/middleware.test.js --forceExit",
+    "lint": "eslint src/ tests/",
+    "lint:fix": "eslint src/ tests/ --fix",
+    "migrate": "node scripts/runMigrations.js",
+    "reset:db": "node scripts/resetDatabase.js",
+    "check:db": "node scripts/check-database.js",
+    "pg:help": "node scripts/windows-postgres-help.js",
+    "check:pg": "node scripts/check-postgres-installed.js",
+    "create:db": "node scripts/create-database-windows.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "winston": "^3.10.0",
+    "helmet": "^7.0.0",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0",
+    "express-mongo-sanitize": "^2.2.0",
+    "hpp": "^0.2.3",
+    "express-rate-limit": "^6.8.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0",
+    "dotenv": "^16.3.1",
+    "prom-client": "^14.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1",
+    "supertest": "^6.3.3",
+    "nodemon": "^3.0.1",
+    "eslint": "^8.45.0"
+  }
+}
